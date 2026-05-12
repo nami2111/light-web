@@ -14,7 +14,7 @@ Docs are local at `node_modules/vite-plus/docs` or online at https://viteplus.de
 
 <!--VITE PLUS END-->
 
-# LightWeb — Agent Guide
+# Repo — Agent Guide
 
 ## Toolchain
 
