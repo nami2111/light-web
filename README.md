@@ -36,36 +36,18 @@ vp help
 
 ## Getting Started
 
-Scaffold a new project from this template:
+Clone this repo and re-initialize for a new project:
 
 ```bash
-vp create github:nami2111/light-web --directory my-app
+git clone https://github.com/nami2111/light-web.git my-app
 cd my-app
+vp install
 ```
 
-Then install and start using your package manager of choice:
+Then start the dev server:
 
 ```bash
-# pnpm
-pnpm install
 vp dev
-
-# npm
-npm install
-npx vp dev
-
-# bun
-bun install
-bunx vp dev
-```
-
-Omit `--directory` to use the repo name as the folder name:
-
-```bash
-vp create github:nami2111/light-web
-cd light-web
-pnpm install   # or npm install / bun install
-vp dev         # or npx vp dev / bunx vp dev
 ```
 
 Open [localhost:5173](http://localhost:5173).
